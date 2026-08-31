@@ -16,6 +16,10 @@ This proof keeps the trust boundary visible. Clerk authenticates the request; a 
 
 This is a security-focused proof, not a replica of a client application. It contains no production IDs, keys, buckets, copied UI, or customer data.
 
+## Security review sample
+
+[SECURITY-REVIEW-SAMPLE.md](./SECURITY-REVIEW-SAMPLE.md) shows how the same trust boundary would be documented in an authorized assessment: scope and stop conditions, severity rationale, reproducible evidence, verified controls, open production gaps, and a separate Chrome-extension review plan. It is explicitly an audit of this owned reference—not client history or a claim that this repository contains an extension.
+
 ## Authorization matrix
 
 | Clerk organization role | Homeowner documents | Board documents | Admin documents |
