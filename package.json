@@ -7,9 +7,10 @@
   "scripts": {
     "build": "WRANGLER_WRITE_LOGS=false wrangler pages functions build --outdir=.wrangler/build",
     "test": "vitest run",
+    "test:routes": "node test/pages-routing-smoke.mjs",
     "test:watch": "vitest",
     "typecheck": "tsc --noEmit",
-    "verify": "pnpm typecheck && pnpm test && pnpm build"
+    "verify": "pnpm typecheck && pnpm test && pnpm build && pnpm test:routes"
   },
   "engines": {
     "node": ">=22.12"

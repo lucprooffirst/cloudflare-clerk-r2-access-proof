@@ -102,13 +102,13 @@ For a real Clerk session, use a same-origin page that sets Clerk's `__session` c
 5. Set `CLERK_AUTHORIZED_PARTIES` to the exact Preview/Production origins that should be accepted.
 6. Deploy, then run the live matrix in [VERIFICATION.md](./VERIFICATION.md).
 
-The `functions/` directory is at the repository root, as required by Pages Functions. `public/_routes.json` limits Functions invocations to `/api/*`.
+The `functions/` directory is at the repository root, as required by Pages Functions. `public/_routes.json` limits Functions invocations to `/api/*`. The collection route and the nested `[scope]/[name]` route are deliberately non-overlapping; the verification command boots Wrangler locally and confirms the compiled Pages router keeps them distinct.
 
 ## Security boundary and non-claims
 
 This proof assumes an authorized backend process assigns Clerk organization roles correctly. It does not let a user select or edit their own role. It does not implement malware scanning, retention, audit-log shipping, object versioning, legal-record controls, or a Clerk sign-in UI. Those are production design decisions, not details to pretend away in a code sample.
 
-The in-memory R2 test double is intentionally narrow and records exact prefixes and calls. It proves policy ordering, tenant-key construction, and response behavior. A deployed smoke test is still required to prove a particular Cloudflare account's R2 binding, Clerk keys, and origin configuration.
+The in-memory R2 test double is intentionally narrow and records exact prefixes and calls. It proves policy ordering, tenant-key construction, and response behavior. A local Wrangler smoke test additionally exercises the compiled Pages router. A deployed smoke test is still required to prove a particular Cloudflare account's R2 binding, Clerk keys, and origin configuration.
 
 ## Primary references
 

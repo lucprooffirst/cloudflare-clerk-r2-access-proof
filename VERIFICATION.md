@@ -16,6 +16,7 @@ Expected result:
 - TypeScript reports no errors.
 - All tests pass.
 - Wrangler builds the Pages Functions bundle.
+- A local Wrangler instance proves the collection and item URLs reach distinct compiled routes.
 - No real credentials are required by the tests.
 
 The tests assert:
@@ -32,6 +33,7 @@ The tests assert:
 - A path cannot inject another organization ID.
 - Only Admin can upload, with enforced filename, type, and size rules.
 - Provider exceptions are converted into sanitized `500` responses.
+- The compiled Pages router sends `/api/documents` to the collection handler and `/api/documents/{scope}/{name}` to the item handler.
 
 ## Live deployment matrix
 
