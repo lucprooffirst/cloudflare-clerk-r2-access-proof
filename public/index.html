@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Clerk + R2 access proof</title>
+    <style>
+      :root { color-scheme: dark; font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
+      body { margin: 0; background: #08111f; color: #e8eef8; }
+      main { max-width: 760px; margin: 0 auto; padding: 80px 24px; }
+      p { color: #aebdd0; line-height: 1.65; }
+      code { color: #8ee3c2; }
+      .card { margin-top: 32px; padding: 24px; border: 1px solid #25344a; border-radius: 16px; background: #0e1a2b; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p>Proof First Engineering</p>
+      <h1>Cloudflare Pages + Clerk + R2 access proof</h1>
+      <p>A small, auditable reference implementation for request authentication, organization-role authorization, tenant-isolated object keys, and protected document operations.</p>
+      <div class="card">
+        <strong>Security posture</strong>
+        <p>Every <code>/api/*</code> request is denied unless a valid Clerk session and an explicitly allowed role authorize the exact operation. R2 keys are constructed only on the server.</p>
+      </div>
+    </main>
+  </body>
+</html>

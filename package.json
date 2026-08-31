@@ -1,0 +1,43 @@
+{
+  "name": "cloudflare-clerk-r2-access-proof",
+  "version": "1.0.0",
+  "private": false,
+  "description": "A deny-by-default Clerk and R2 authorization proof for Cloudflare Pages Functions.",
+  "type": "module",
+  "scripts": {
+    "build": "WRANGLER_WRITE_LOGS=false wrangler pages functions build --outdir=.wrangler/build",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "verify": "pnpm typecheck && pnpm test && pnpm build"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "keywords": [
+    "cloudflare-pages",
+    "clerk",
+    "r2",
+    "authorization",
+    "security"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lucprooffirst/cloudflare-clerk-r2-access-proof.git"
+  },
+  "homepage": "https://github.com/lucprooffirst/cloudflare-clerk-r2-access-proof#readme",
+  "bugs": {
+    "url": "https://github.com/lucprooffirst/cloudflare-clerk-r2-access-proof/issues"
+  },
+  "packageManager": "pnpm@11.19.0",
+  "dependencies": {
+    "@clerk/backend": "3.16.13"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20260831.1",
+    "typescript": "5.9.3",
+    "vitest": "4.1.11",
+    "wrangler": "4.127.1"
+  }
+}
